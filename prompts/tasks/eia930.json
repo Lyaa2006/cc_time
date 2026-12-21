@@ -1,0 +1,12 @@
+{
+  "dataset": "eia930",
+  "forecast_target": "hourly electricity demand",
+  "channel_type": "US balancing authority",
+  "geographic_scope": "United States",
+  "frequency": "1h",
+  "task_description": "Forecast hourly electricity demand for U.S. balancing authorities in the EIA-930 load dataset. Each series ID identifies a balancing authority and timestamps are UTC.",
+  "column_descriptions": {
+    "target": "Observed hourly electricity demand for a balancing authority.",
+    "causal_input": "Causally filled historical demand used as the model input."
+  }
+}

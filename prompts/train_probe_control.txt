@@ -1,0 +1,5 @@
+Start from Raw and develop a different core mechanism from previous probes. Review previous submitted probe code to identify directions already explored. Do not reuse a previous probe's pipeline or add a new component to it.
+
+After each probe, the submitted candidate is saved and program/ is reset to Raw. Explore a different direction next; do not restore a previous probe.
+
+When external data services are available, use them in one or two probes and explore other directions in the rest.

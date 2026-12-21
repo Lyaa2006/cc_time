@@ -1,0 +1,3 @@
+Write directional takeaways in at most 150 words to guide future exploration. Describe useful mechanisms, their observed effects relative to the baseline, and practical trade-offs or conditions for use.
+Keep promising alternatives, without ranking them or attributing differences to individual components unless the evidence supports it. Focus on actionable insights rather than detailed metrics, per-probe reports, or evidence limitations.
+When relevant, distinguish a fallback to Raw from evidence that the proposed method was ineffective.

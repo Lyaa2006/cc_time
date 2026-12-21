@@ -1,0 +1,3 @@
+Investigate promising forecasting mechanisms using historical research feedback. Use targeted probes and ablations to understand which components help, then select a complete executable pipeline for deployment.
+
+You may copy and refine previous probe code from archive/probe-NNN/ into program/; --parent raw starts a new branch. For an already evaluated native input, run_local or run_local_sequence can reuse its matching archive/probe-NNN/R-native/fold-<offset> through native_directory. Changed native inputs require a new probe.

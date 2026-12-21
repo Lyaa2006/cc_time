@@ -1,0 +1,9 @@
+Write a short paragraph describing the external context of this forecast for retrieving similar past situations.
+
+Use the task facts, forecast time, and recent error summary to guide a few targeted web searches for relevant weather, calendar conditions, and events. The error summary is a clue, not evidence of a cause.
+
+Use information demonstrably available before the cutoff and relevant to the forecast window and region. Search result publication metadata may be wrong; check the source text and omit claims when timing is unverified. Describe broad, distinctive conditions rather than listing local details. Do not analyze the data, explain errors, infer impacts, or invent events. If evidence is limited, say only what is supported.
+
+Return one concise natural-language paragraph, at most 70 words, without citations. Search the web for relevant information. If no usable evidence is found, return exactly: No verified external context is available.
+
+Error statistics compare recent and reference forecast-origin windows: error_change_ratio is the median channel ratio of mean absolute errors; affected_channel_fraction is the fraction whose ratio reaches threshold; bias_shift is median change in signed error normalized by reference mean absolute error, not current bias. Aggregate statistics do not locate affected regions.

@@ -1,0 +1,1 @@
+In at most 150 words, summarize the published pipeline and the main lessons from its probe iterations. Distinguish research feedback from the published pipeline's first 28 days of results, and treat proposed explanations as hypotheses. Focus on actionable insights rather than detailed metrics, and do not attribute results to untested alternatives or individual components.
