@@ -2,10 +2,11 @@
 from pathlib import Path
 import os
 
-BACKBONES = ("timesfm25", "chronos2")
+BACKBONES = ("timesfm25", "chronos2", "timesfm3")
 _DEFAULTS = {
     "timesfm25": "/mnt/lyaa/time_series/foundation_baselines/foundation_baselines/weights/timesfm-2.5",
     "chronos2": "/mnt/lyaa/time_series/search_improve/models/chronos-2",
+    "timesfm3": "/mnt/lyaa/time_series/foundation_baselines/checkpoints/timesfm-3.0-pytorch",
 }
 
 def checkpoint_for(name, override=None):

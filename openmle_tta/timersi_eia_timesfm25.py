@@ -1,2 +1,4 @@
-"""Compatibility imports for the TimesFM backbone interface."""
-from .interfaces.timersi_eia_timesfm25 import *
+"""Compatibility alias for the EIA-930 model interface."""
+import sys
+from .interfaces.eia930 import timesfm25 as _module
+sys.modules[__name__] = _module
